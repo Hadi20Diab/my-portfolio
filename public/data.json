@@ -3,10 +3,10 @@
         "name": "Hadi Diab",
         "title": "Full Stack Developer",
         "email": "hadidiab33@gmail.com",
-        "phone": "+961 70 918 569",
+        "phone": "+961 78810622",
         "location": "Lebanon",
-        "bio": "Computer Engineer passionate about building fast, beautiful, and accessible web products. I work across the full stack — from pixel-perfect React/Next.js frontends to robust Node.js, Django, and FastAPI backends — and I care deeply about both developer experience and end-user experience. Recently, I have been leveraging AI/ML technologies like OpenAI API, LangChain, and Pinecone to build intelligent, scalable solutions.",
-        "tagline": "Hi, I am a Full Stack Developer with expertise in AI/ML technologies."
+        "bio": "Software Engineer and Full Stack Developer with hands-on experience building web applications, backend systems, and AI-powered solutions. Skilled in JavaScript, TypeScript, Node.js, NestJS, Next.js, and database-driven application development. Experienced in integrating LLM APIs, developing AI chatbot solutions, and using AI-assisted development tools to improve coding workflows, debugging, and productivity.",
+        "tagline": "Hi, I am a Full Stack Developer building practical web and AI-powered solutions."
     },
     "socialLinks": {
         "linkedin": "https://www.linkedin.com/in/hadi-diab-view/",
@@ -16,31 +16,35 @@
     "skills": {
         "categories": [
             {
-                "label": "Frontend",
-                "items": ["JavaScript", "TypeScript", "React.js", "Next.js", "HTML5", "CSS3", "SCSS", "Tailwind CSS", "Bootstrap", "Angular"]
+                "label": "Web Development",
+                "items": ["React.js", "Next.js", "TypeScript", "JavaScript", "Vue.js", "Angular", "Responsive UI"]
             },
             {
-                "label": "Backend",
-                "items": ["Node.js", "Express.js", "Python", "Django", "FastAPI", "REST API", "GraphQL"]
+                "label": "Backend Development",
+                "items": ["Node.js", "NestJS", "Express.js", "REST APIs", "API Integrations"]
             },
             {
-                "label": "Database",
-                "items": ["MongoDB", "MySQL", "PostgreSQL", "Supabase", "Firebase"]
+                "label": "Databases",
+                "items": ["PostgreSQL", "Supabase", "MongoDB", "Prisma", "TypeORM"]
             },
             {
-                "label": "Tools & DevOps",
-                "items": ["Git", "GitHub", "Docker", "Vercel", "Postman", "VS Code"]
+                "label": "Mobile Development",
+                "items": ["React Native", "Flutter", "Kotlin"]
             },
             {
-                "label": "Design",
-                "items": ["Figma", "Adobe XD", "UI/UX Design", "Responsive Design"]
+                "label": "Software Engineering",
+                "items": ["Object-Oriented Programming", "Debugging", "Authentication", "Role-Based Access Control", "API Documentation"]
             },
             {
-                "label": "AI & ML",
-                "items": ["OpenAI API", "LangChain", "Pinecone", "Vector Search", "Prompt Engineering", "Embeddings", "Gemini"]
+                "label": "DevOps & Tools",
+                "items": ["Git", "GitHub", "Docker", "CI/CD", "Database Migrations", "Deployment Troubleshooting"]
+            },
+            {
+                "label": "Additional",
+                "items": ["AI API Integrations", "Webhooks", "Automated Testing"]
             }
         ],
-        "technical": ["JavaScript", "TypeScript", "React.js", "Next.js", "Angular", "Node.js", "Express.js", "Python", "Django", "FastAPI", "HTML5", "CSS3", "SCSS", "Tailwind CSS", "Bootstrap", "MongoDB", "MySQL", "PostgreSQL", "Supabase", "Firebase", "Git", "GitHub", "Docker", "Figma", "Adobe XD", "OpenAI API", "LangChain", "Pinecone", "Vector Search"],
+        "technical": ["React.js", "Next.js", "TypeScript", "JavaScript", "Vue.js", "Angular", "Responsive UI", "Node.js", "NestJS", "Express.js", "REST APIs", "API Integrations", "PostgreSQL", "Supabase", "MongoDB", "Prisma", "TypeORM", "React Native", "Flutter", "Kotlin", "Object-Oriented Programming", "Debugging", "Authentication", "Role-Based Access Control", "API Documentation", "Git", "GitHub", "Docker", "CI/CD", "Database Migrations", "Deployment Troubleshooting", "AI API Integrations", "Webhooks", "Automated Testing"],
         "languages": [
             {"name": "Arabic", "level": "Native"},
             {"name": "English", "level": "Fluent"},
@@ -49,34 +53,47 @@
     },
     "experience": [
         {
+            "title": "Full Stack Web Developer",
+            "company": "RADIKAL | Remote",
+            "period": "June 2026 - Dec 2026",
+            "description": "Developed backend services and REST APIs for Atizan Ledger using NestJS, TypeScript, PostgreSQL, and TypeORM. Implemented authentication, role-based access control, and safeguards for financial operations. Worked on database migrations, CI/CD workflows, deployment processes, and staging issue resolution. Collaborated with frontend developers to troubleshoot API integration issues and improve application reliability."
+        },
+        {
             "title": "Full Stack Web Development Intern",
             "company": "Digital Hub, Siblen, Lebanon, Hybrid",
             "period": "Jan 2026 - May 2026",
-            "description": "Built and deployed full-stack web applications using Next.js, React, and Node.js, delivering scalable and user-focused solutions. Designed and developed RESTful APIs with Express.js, NestJS, and FastAPI/Django, with solid experience in authentication and system integration. Worked with multiple databases (PostgreSQL, MySQL, MongoDB) to design efficient data models and manage application data. Followed modern development practices including Git/GitHub workflows, Agile/Scrum, CI/CD basics, and clean architecture principles (SOLID, design patterns).",
+            "description": "Built web applications using Next.js, React, and backend technologies. Developed and integrated REST APIs and worked with relational and NoSQL databases. Applied Git-based collaboration and modern software development practices.",
             "website": "https://www.linkedin.com/company/the-digital-hub-unrwa/"
         },
         {
             "title": "Web Developer",
-            "company": "Cyber Weavers",
+            "company": "Cyber Weavers | Onsite, Saida, Lebanon, Full time",
             "period": "June 2024 - March 2026",
-            "description": "Developed and maintained web applications using Next.js, and Express.js. Integrated REST APIs, improved UI components, and optimized performance. Implemented dashboards, landing pages, and interactive interfaces. Collaborated with designers and developers to deliver scalable features.",
+            "description": "Developed and maintained web applications using Next.js and Express.js. Integrated REST APIs, databases, and third-party services to support application functionality. Troubleshot application issues and improved performance and maintainability. Integrated AI-powered features into web applications where required.",
             "website": "https://cyber-weavers.com"
-        },
-        {
-            "title": "Coding Teacher",
-            "company": "BrightChamps Academy",
-            "period": "June 2022 - March 2026",
-            "description": "Taught Python, Java, HTML/CSS/JavaScript and other programming languages to students aged 8–16. Helped students build practical mini-projects. Prepared structured lessons and improved student engagement through hands-on coding.",
-            "website": "https://brightchamps.com"
         }
     ],
     "education": {
-        "degree": "Computer Engineering",
-        "institution": "Lebanese University",
+        "degree": "Bachelor of Science in Computer Engineering",
+        "institution": "Lebanese International University",
         "institutionUrl": "https://liu.edu.lb/LIU/",
-        "period": "2018 - 2022",
-        "description": "Focused on software engineering, web development, and computer systems."
+        "period": "Oct 2019 - June 2023",
+        "description": "Bachelor of Science in Computer Engineering."
     },
+    "certifications": [
+        {
+            "name": "Training of Trainers (TOT) — IABC",
+            "period": "June 2026"
+        },
+        {
+            "name": "Web Development — Digital Opportunity Trust (DOT) Lebanon",
+            "period": "June 2022"
+        },
+        {
+            "name": "Mobile Application Development Training Program — DOT Lebanon",
+            "period": "September 2020"
+        }
+    ],
     "services": [
         {
             "title": "DESIGN",
@@ -118,18 +135,28 @@
         {
             "name": "Efendim Platform",
             "tagline": "AI-powered multi-channel chatbot platform",
-            "description": "Production AI chatbot platform for Efendim.io. Handles multi-channel conversations (WhatsApp, Instagram, Telegram), uses Pinecone vector search for intelligent knowledge retrieval, Firebase for real-time state and auth, Supabase for structured data, and OpenAI/LangChain for LLM-powered responses. Features human escalation, webhooks and full API integrations.",
-            "technologies": ["Next.js", "Firebase", "Pinecone", "Supabase", "OpenAI", "LangChain", "PostgreSQL"],
+            "description": "Developed an embeddable AI chatbot platform that enables businesses to integrate AI-powered assistants into their websites. Integrated LLM APIs and implemented API and webhook integrations for subscription-related workflows using Stripe. Applied prompt-based configurations and AI integration techniques to improve chatbot behavior and responses.",
+            "technologies": ["Next.js", "Node.js", "Firebase", "LLM APIs", "Stripe", "REST APIs"],
             "url": "http://efendim.io",
             "github": "",
             "featured": true,
             "category": "AI Platform"
         },
         {
+            "name": "Drapeon: Luxury Formalwear Rental Platform",
+            "tagline": "Multi-vendor luxury formalwear rental platform",
+            "description": "Developed backend features for a multi-vendor platform, including inventory and billing integrations. Integrated an AI stylist assistant using the Gemini API and Pinecone for retrieval-based recommendations. Worked with PostgreSQL and Prisma to manage application data.",
+            "technologies": ["Qwik", "NestJS", "TypeScript", "Prisma", "PostgreSQL", "Gemini API", "Pinecone", "Stripe"],
+            "url": "",
+            "github": "",
+            "featured": true,
+            "category": "Full Stack"
+        },
+        {
             "name": "Halal Education: Marketplace",
             "tagline": "Halal-compliant online marketplace",
-            "description": "Designed and implemented the backend architecture for a halal-compliant online marketplace. Built features including user roles, product listings, secure transactions, and order workflows. Collaborated with the frontend team to ensure smooth integration with backend services. Developed scalable APIs with full documentation using OpenAPI. Containerized backend services using Docker Compose for efficient development and deployment.",
-            "technologies": ["Next.js", "Express.js", "Prisma", "PostgreSQL", "Docker Compose", "OpenAPI"],
+            "description": "Architected the backend for a halal-compliant marketplace with Stripe payment integration. Developed scalable OpenAPI-documented services and containerized the system with Docker.",
+            "technologies": ["Next.js", "Express.js", "Prisma", "PostgreSQL", "Stripe", "Docker", "OpenAPI"],
             "url": "https://dev.halal.education",
             "github": "",
             "featured": true,
@@ -143,7 +170,7 @@
         { "value": "100%", "label": "Client Satisfaction" }
     ],
     "resume": {
-        "filename": "Hadi Diab - Computer Engineer-Cirriculum Vitae.docx.pdf",
-        "path": "/Hadi Diab - Computer Engineer-Cirriculum Vitae.docx.pdf"
+        "filename": "Hadi Diab CV.pdf",
+        "path": "/Hadi%20Diab%20CV.pdf"
     }
 }
