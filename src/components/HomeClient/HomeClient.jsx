@@ -39,6 +39,23 @@ function LazySection({ children, minHeight = '400px', id }) {
 }
 
 export default function HomeClient() {
+  useEffect(() => {
+    const hash = window.location.hash
+    if (!hash) return
+    const id = hash.slice(1)
+    let attempts = 0
+    const tryScroll = () => {
+      const el = document.getElementById(id)
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth' })
+        return
+      }
+      attempts++
+      if (attempts < 40) setTimeout(tryScroll, 100)
+    }
+    setTimeout(tryScroll, 100)
+  }, [])
+
   return (
     <>
       <HeroSection />
