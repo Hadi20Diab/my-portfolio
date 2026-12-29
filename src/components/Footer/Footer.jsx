@@ -3,12 +3,13 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { useEffect, useState } from 'react'
+import { usePathname } from 'next/navigation'
 import { FiMail, FiHeart } from 'react-icons/fi'
 import { SiGithub, SiLinkedin } from 'react-icons/si'
 
 const NAV_LINKS = [
-  { label: 'About', href: '#aboutSection' },
-  { label: 'Skills', href: '#skillsSection' },
+  { label: 'About', sectionHref: '#aboutSection' },
+  { label: 'Skills', sectionHref: '#skillsSection' },
   { label: 'Projects', href: '/projects' },
   { label: 'Contact', href: '/contact' },
 ]
@@ -16,6 +17,8 @@ const NAV_LINKS = [
 export default function Footer() {
   const [theme, setTheme] = useState('light')
   const year = new Date().getFullYear()
+  const pathname = usePathname()
+  const isHome = pathname === '/'
 
   useEffect(() => {
     if (typeof document === 'undefined') return
@@ -59,8 +62,8 @@ export default function Footer() {
             <span className="footerNavTitle">Navigation</span>
             <ul>
               {NAV_LINKS.map(l => (
-                <li key={l.href}>
-                  <Link href={l.href}>{l.label}</Link>
+                <li key={l.href || l.sectionHref}>
+                  <Link href={l.sectionHref ? (isHome ? l.sectionHref : `/${l.sectionHref}`) : l.href}>{l.label}</Link>
                 </li>
               ))}
             </ul>

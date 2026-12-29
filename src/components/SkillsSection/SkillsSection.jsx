@@ -81,7 +81,7 @@ export default function SkillsSection() {
   const activeDescription = categoryDescriptions[normalizeKey(activeCategory?.label || '')] || 'A focused set of tools I use to design, build, and ship production work.'
 
   return (
-    <section className="skillsSection" id="skillsSection" ref={containerRef}>
+    <section className="skillsSection" ref={containerRef}>
       <div className="skillsInner">
         <TitleBox><h2>Skills</h2></TitleBox>
 

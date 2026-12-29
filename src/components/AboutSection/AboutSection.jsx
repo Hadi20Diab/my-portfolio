@@ -25,7 +25,7 @@ export default function AboutSection() {
 
     if (!data) {
         return (
-            <section id="aboutSection" className="aboutSection scroll-offset" ref={containerRef}>
+            <section className="aboutSection scroll-offset" ref={containerRef}>
                 <div className="aboutContainer">
                     <Loading text='Loading About...'/>
                 </div>
@@ -40,7 +40,7 @@ export default function AboutSection() {
     }
 
     return (
-        <section id="aboutSection" className="aboutSection" ref={containerRef}>
+        <section className="aboutSection" ref={containerRef}>
             <div className="aboutContainer">
                 {/* <div className="aboutHeader">
                     <div className="titleBox">

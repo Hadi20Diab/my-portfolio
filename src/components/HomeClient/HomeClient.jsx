@@ -42,9 +42,9 @@ export default function HomeClient() {
   return (
     <>
       <HeroSection />
-      <LazySection minHeight="520px"><AboutSection /></LazySection>
+      <LazySection id="aboutSection" minHeight="520px"><AboutSection /></LazySection>
       <LazySection minHeight="160px"><StatsSection /></LazySection>
-      <LazySection minHeight="400px"><SkillsSection /></LazySection>
+      <LazySection id="skillsSection" minHeight="400px"><SkillsSection /></LazySection>
       <LazySection minHeight="400px"><ProjectsSection /></LazySection>
       <LazySection minHeight="400px"><ExperienceSection /></LazySection>
     </>
